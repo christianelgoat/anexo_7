@@ -1,0 +1,5 @@
+{
+  "name": "Project Budget Breakdown",
+  "description": "An interactive visualization of the project's cost distribution, allowing users to explore budget allocations through a dynamic donut chart based on a new focus on validation.",
+  "requestFramePermissions": []
+}
